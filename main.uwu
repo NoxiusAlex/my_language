@@ -1,0 +1,54 @@
+int val () {
+  cout << 1;
+}
+
+void val (int gg) {
+  if (gg) {
+    val(gg);
+  } else {
+    return;
+  }
+}
+
+int main() {
+  int i = 0;
+  int sum = 0;
+  float f = 0;
+  bool ok = true;
+  char ch = 'Z';
+  val (ch);
+  if (a == b) {
+    cout << 1;
+  } else {
+    cout << 2;
+  }
+
+  array a;
+  fill(a, 10);
+  int i = 7+9;
+  for (i = 0; i < 20; i++) {
+  }
+
+  i = 0;
+  while (i < 5) {
+    f += avg(i, 10);
+    i++;
+  }
+
+  i = 0;
+
+
+//  sum += 1;
+  sum -= 2;
+  sum *= 3;
+  sum /= 2;
+  sum %= 7;
+
+
+  i++;
+  i--;
+  ++i;
+  --i;
+
+  return sum;
+}
